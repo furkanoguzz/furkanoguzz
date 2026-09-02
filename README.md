@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Furkan 👋
 
-<!--
-**furkanoguzz/furkanoguzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Robotics & AI student focused on building real-world systems with embedded hardware, artificial intelligence and computer vision.
 
-Here are some ideas to get you started:
+### 🔧 Current Focus
+- Embedded Systems & IoT
+- Edge AI
+- Computer Vision
+- Robotics
+- Linux & Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies
+- Python
+- ESP32
+- Raspberry Pi
+- Linux
+- Git & GitHub
+
+### 🚀 Currently Building
+I'm working on hands-on robotics and embedded AI projects, with a focus on turning prototypes into documented, measurable and demo-ready systems.
+
+### 🎯 2027 Goal
+I'm preparing for an internship in:
+**Robotics • Embedded Systems • AI • Computer Vision • Automation**
+
+---
+
+> Build. Test. Measure. Improve.
