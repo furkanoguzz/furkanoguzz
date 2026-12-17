@@ -1,28 +1,26 @@
-# Hi, I'm Furkan 👋
+# Davut Furkan Oğuz
 
-I'm a Robotics & AI student focused on building real-world systems with embedded hardware, artificial intelligence and computer vision.
+**Robotics & AI student · Embedded software and IoT**  
+Aydın Adnan Menderes University, Söke Vocational School · Türkiye
 
-### 🔧 Current Focus
-- Embedded Systems & IoT
-- Edge AI
-- Computer Vision
-- Robotics
-- Linux & Python
+I build ESP32 and Raspberry Pi prototypes. I’m especially interested in what happens between a sensor reading and a useful response from a device.
 
-### 🛠️ Technologies
-- Python
-- ESP32
-- Raspberry Pi
-- Linux
-- Git & GitHub
+[LinkedIn](https://www.linkedin.com/in/davutfurkanoguz/) · [Project index](https://github.com/furkanoguzz/furkanoguzz/blob/main/PROJECTS.md)
 
-### 🚀 Currently Building
-I'm working on hands-on robotics and embedded AI projects, with a focus on turning prototypes into documented, measurable and demo-ready systems.
+## [ESP32-S3 fall detection prototype](https://github.com/furkanoguzz/esp32-fall-detection)
 
-### 🎯 2027 Goal
-I'm preparing for an internship in:
-**Robotics • Embedded Systems • AI • Computer Vision • Automation**
+I led a three-person team that built a prototype to detect a sequence of low acceleration, impact and stillness. The device displays its status on a TFT screen and a local web dashboard, with optional Telegram alerts.
 
----
+[Prototype photos](https://github.com/furkanoguzz/esp32-fall-detection#prototype) · [Detection logic](https://github.com/furkanoguzz/esp32-fall-detection/blob/main/docs/algorithm.md) · [C++ tests](https://github.com/furkanoguzz/esp32-fall-detection/blob/main/tests/fall_detector_test.cpp)
 
-> Build. Test. Measure. Improve.
+## Tools and interests
+
+- **Firmware and hardware** · C/C++, ESP32-S3, Arduino framework, PlatformIO, I²C, SPI, Wi-Fi
+- **Prototyping** · Raspberry Pi, Python, Linux, Git
+- **Currently exploring** · ESP-IDF, FreeRTOS, STM32, TinyML and computer vision
+
+I serve on the board of my IEEE Robotics and Automation Society (RAS) student community. I’m looking for a 12-week workplace training placement in spring 2027 focused on embedded software, IoT or edge AI.
+
+## Türkçe
+
+ADÜ Söke MYO Robotik ve Yapay Zekâ önlisans öğrencisiyim. ESP32 ve Raspberry Pi ile prototipler geliştiriyorum. Üç kişilik düşme algılama ekibine liderlik ettim ve IEEE RAS öğrenci topluluğu yönetim kurulunda görev alıyorum. 2027 bahar döneminde yaklaşık 12 haftalık zorunlu işletmede mesleki eğitimimi gömülü yazılım, IoT veya cihaz üzerinde yapay zekâ alanında yapmak istiyorum.
